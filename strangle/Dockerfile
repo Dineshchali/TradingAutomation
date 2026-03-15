@@ -6,9 +6,8 @@ RUN apt-get upgrade -y
 # Change TimeZone
 ENV TZ=Asia/Calcutta
 ENV slack_token=" "
-ENV INTEGRATE_API_TOKEN=" "
-ENV INTEGRATE_API_SECRET=" "
-ENV TOTP=""
+ENV ZERODHA_API_KEY=" "
+ENV ZERODHA_ACCESS_TOKEN=" "
 ENV CONNECTION_STRING=" "
 RUN ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && echo $TZ > /etc/timezone
 RUN echo $(date)
